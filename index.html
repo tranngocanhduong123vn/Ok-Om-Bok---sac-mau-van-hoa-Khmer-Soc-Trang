@@ -31,11 +31,19 @@
 
     <nav class="navbar">
 
-        <a href="#trang-chu">Trang chủ</a>
-        <a href="#gioi-thieu">Giới thiệu</a>
-        <a href="#hoat-dong">Hoạt động lễ hội</a>
-        <a href="#hinh-anh">Hình ảnh & Video</a>
-        <a href="#gia-tri">Giá trị văn hóa</a>
+        <div class="nav-main">
+            <a href="#trang-chu">Trang chủ</a>
+            <a href="#gioi-thieu">Giới thiệu</a>
+            <a href="#hoat-dong">Hoạt động</a>
+            <a href="#hinh-anh">Hình ảnh &amp; Video</a>
+            <a href="#gia-tri">Giá trị</a>
+            <a href="#tac-gia">Tác giả</a>
+        </div>
+
+        <div class="nav-auth">
+            <button type="button" class="auth-button auth-login" data-auth="login">Đăng nhập</button>
+            <button type="button" class="auth-button auth-register" data-auth="register">Đăng ký</button>
+        </div>
 
     </nav>
 
@@ -437,7 +445,7 @@
                 <h2 class="section-title">Liên hệ với chúng tôi</h2>
                 <p>
                     Bạn có câu hỏi hoặc góp ý về lễ hội Ok Om Bok và nội dung website?
-                    Hãy gửi lời nhắn cho nhóm. Ý kiến của bạn sẽ giúp chúng tôi hoàn thiện
+                    Liên hệ qua Gmail: <a href="mailto:Vient4014@gmail.com">Vient4014@gmail.com</a>. Hãy gửi lời nhắn cho nhóm. Ý kiến của bạn sẽ giúp chúng tôi hoàn thiện
                     website và lan tỏa nét đẹp văn hóa Khmer.
                 </p>
             </div>
@@ -485,35 +493,50 @@
 
         <div class="footer-line"></div>
 
-        <div class="team-details">
+        <div class="team-details" id="tac-gia">
             <h2 class="team-section-title">THÔNG TIN NHÓM THỰC HIỆN</h2>
 
             <div class="team-info-card">
                 <p><strong>Trường:</strong> THPT Hoàng Diệu</p>
                 <p><strong>Lớp:</strong> 12A1</p>
                 <p><strong>Giáo viên hướng dẫn:</strong> Trần Thị Kim Thoa</p>
+                <p><strong>Email chủ sở hữu:</strong> <a href="mailto:Vient4014@gmail.com">Vient4014@gmail.com</a></p>
             </div>
 
             <h2 class="team-section-title">ĐỘI NGŨ THỰC HIỆN</h2>
 
-            <div class="team-grid">
-                <p class="team-member"><strong>TRẦN NGỌC BÍCH THƠ</strong><br>
-                Thiết kế cấu trúc HTML tổng thể, xây dựng Header, thanh điều hướng và Banner.</p>
+            <div class="team-tables">
+                <section class="team-table-box">
+                    <h3>NHÓM 3</h3>
+                    <ol class="team-name-list">
+                        <li class="member-color-1">TRẦN NGỌC BÍCH THƠ</li>
+                        <li class="member-color-2">LÂM MỸ NGÂN</li>
+                        <li class="member-color-3">TRỊNH HÂN HÂN</li>
+                        <li class="member-color-4">TRƯƠNG YẾN VY</li>
+                        <li class="member-color-5">TRẦN THÚY VÂN</li>
+                        <li class="member-color-6">TRẦN NGỌC ÁNH DƯƠNG</li>
+                    </ol>
+                </section>
 
-                <p class="team-member"><strong>LÂM MỸ NGÂN</strong><br>
-                Tìm hiểu và biên soạn nội dung về nguồn gốc, thời gian tổ chức và ý nghĩa của lễ hội Ok Om Bok.</p>
-
-                <p class="team-member"><strong>TRỊNH HÂN HÂN</strong><br>
-                Tìm hiểu và biên soạn nội dung về các hoạt động truyền thống: lễ Cúng Trăng, đua ghe Ngo, thả đèn nước và các hoạt động đặc sắc khác.</p>
-
-                <p class="team-member"><strong>TRƯƠNG YẾN VY</strong><br>
-                Tìm kiếm, chọn lọc tư liệu hình ảnh, video và sắp xếp tài nguyên phục vụ thiết kế website.</p>
-
-                <p class="team-member"><strong>TRẦN THÚY VÂN</strong><br>
-                Biên soạn nội dung về giá trị văn hóa, xây dựng thông tin nhóm và thiết kế phần Footer.</p>
-
-                <p class="team-member"><strong>TRẦN NGỌC ÁNH DƯƠNG</strong><br>
-                Phụ trách thiết kế CSS, xây dựng giao diện, tích hợp các thành phần và kiểm tra, hoàn thiện website.</p>
+                <section class="team-table-box">
+                    <h3>BẢNG NHIỆM VỤ CỦA CÁC THÀNH VIÊN</h3>
+                    <table class="team-table">
+                        <thead>
+                            <tr>
+                                <th>Thành viên</th>
+                                <th>Nhiệm vụ</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>TRẦN NGỌC BÍCH THƠ</td><td>Thiết kế cấu trúc HTML, xây dựng Header, thanh điều hướng và Banner.</td></tr>
+                            <tr><td>LÂM MỸ NGÂN</td><td>Biên soạn nội dung về nguồn gốc, thời gian tổ chức và ý nghĩa lễ hội.</td></tr>
+                            <tr><td>TRỊNH HÂN HÂN</td><td>Biên soạn nội dung về Lễ Cúng Trăng, đua ghe Ngo, thả đèn nước và các hoạt động khác.</td></tr>
+                            <tr><td>TRƯƠNG YẾN VY</td><td>Tìm kiếm, chọn lọc hình ảnh, video và sắp xếp tư liệu cho website.</td></tr>
+                            <tr><td>TRẦN THÚY VÂN</td><td>Biên soạn nội dung giá trị văn hóa, thông tin nhóm và thiết kế Footer.</td></tr>
+                            <tr><td>TRẦN NGỌC ÁNH DƯƠNG</td><td>Thiết kế CSS, tích hợp giao diện và kiểm tra, hoàn thiện website.</td></tr>
+                        </tbody>
+                    </table>
+                </section>
             </div>
 
             <p class="team-message">Website được thực hiện với tinh thần đoàn kết, sáng tạo và mong muốn lan tỏa những giá trị văn hóa truyền thống tốt đẹp của đồng bào Khmer Sóc Trăng.</p>
@@ -532,9 +555,100 @@
 
     </footer>
 
+    <div class="auth-modal" id="auth-modal" aria-hidden="true">
+        <div class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+            <button type="button" class="auth-close" id="auth-close" aria-label="Đóng">&times;</button>
+
+            <div class="auth-tabs">
+                <button type="button" class="auth-tab active" data-mode="login">Đăng nhập</button>
+                <button type="button" class="auth-tab" data-mode="register">Đăng ký</button>
+            </div>
+
+            <h2 id="auth-title">Đăng nhập</h2>
+
+            <form class="auth-form" id="auth-form">
+                <div class="auth-register-field">
+                    <label for="auth-name">Họ và tên</label>
+                    <input id="auth-name" name="name" type="text" autocomplete="name">
+                </div>
+
+                <div>
+                    <label for="auth-email">Email</label>
+                    <input id="auth-email" name="email" type="email" autocomplete="email" required>
+                </div>
+
+                <div>
+                    <label for="auth-password">Mật khẩu</label>
+                    <input id="auth-password" name="password" type="password" autocomplete="current-password" required minlength="6">
+                </div>
+
+                <button type="submit" class="auth-submit">Đăng nhập</button>
+            </form>
+        </div>
+    </div>
+
     <script>
         document.querySelector(".contact-form").addEventListener("submit", function (event) {
             event.preventDefault();
+        });
+
+        const authModal = document.getElementById("auth-modal");
+        const authTitle = document.getElementById("auth-title");
+        const authForm = document.getElementById("auth-form");
+        const authSubmit = authForm.querySelector(".auth-submit");
+        const registerField = authForm.querySelector(".auth-register-field");
+        const authTabs = document.querySelectorAll(".auth-tab");
+
+        function setAuthMode(mode) {
+            const isRegister = mode === "register";
+            authTitle.textContent = isRegister ? "Tạo tài khoản" : "Đăng nhập";
+            authSubmit.textContent = isRegister ? "Đăng ký" : "Đăng nhập";
+            registerField.style.display = isRegister ? "block" : "none";
+            document.getElementById("auth-name").required = isRegister;
+            document.getElementById("auth-password").autocomplete = isRegister ? "new-password" : "current-password";
+
+            authTabs.forEach(function (tab) {
+                tab.classList.toggle("active", tab.dataset.mode === mode);
+            });
+        }
+
+        function openAuth(mode) {
+            setAuthMode(mode);
+            authModal.classList.add("open");
+            authModal.setAttribute("aria-hidden", "false");
+            document.body.classList.add("auth-open");
+            document.getElementById("auth-email").focus();
+        }
+
+        function closeAuth() {
+            authModal.classList.remove("open");
+            authModal.setAttribute("aria-hidden", "true");
+            document.body.classList.remove("auth-open");
+        }
+
+        document.querySelectorAll("[data-auth]").forEach(function (button) {
+            button.addEventListener("click", function () {
+                openAuth(button.dataset.auth);
+            });
+        });
+
+        authTabs.forEach(function (tab) {
+            tab.addEventListener("click", function () {
+                setAuthMode(tab.dataset.mode);
+            });
+        });
+
+        document.getElementById("auth-close").addEventListener("click", closeAuth);
+        authModal.addEventListener("click", function (event) {
+            if (event.target === authModal) closeAuth();
+        });
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") closeAuth();
+        });
+
+        authForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            closeAuth();
         });
     </script>
 
